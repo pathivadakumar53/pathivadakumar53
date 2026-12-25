@@ -31,6 +31,6 @@ Welcome to my GitHub profile! I am passionate about cybersecurity, programming, 
 ### 📫 Connect With Me
 
 * **GitHub:** [pathivadakumar53](https://github.com/pathivadakumar53)
-* **linkedin:**[pathivadakumar](www.linkedin.com/in/kumar-pathivada)
+* **linkedin:**[pathivadakumar](https://www.linkedin.com/in/kumar-pathivada/)
 
 
